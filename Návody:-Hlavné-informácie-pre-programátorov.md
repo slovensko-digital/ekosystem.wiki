@@ -9,7 +9,11 @@ Tvorba aplikacii sa sklada z viacerych krokov:
 2. Vytvorenie statickeho prototypu aplikacie cez gov.uk prototype. Podstatne je tu vyladit flow, texty, chybove hlasky.
 3. Programovanie samotnej aplikacie, napojenie na API centraly, zasielanie vyplnenych udajov smerom na centralu.
 
-Zoznam aplikacii, ktore treba urobit [navody v gdocs](https://docs.google.com/document/d/18Tp_HiiXIgWZlCG4jduXNtxLGx7TGZcEDhO-pOP4UIw/edit)
+Zoznam aplikacii, ktore treba urobit 
+
+[Navody v gdocs](https://docs.google.com/document/d/18Tp_HiiXIgWZlCG4jduXNtxLGx7TGZcEDhO-pOP4UIw/edit)
+
+Issues na githube:
 - [ ] [zmena trvaleho bydliska](https://github.com/slovensko-digital/ekosystem/issues/29)
 - [ ] [zalozenie zivnosti](https://github.com/slovensko-digital/ekosystem/issues/30)
 - [ ] [zalozenie sro](https://github.com/slovensko-digital/ekosystem/issues/31)
