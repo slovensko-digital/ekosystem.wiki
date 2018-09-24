@@ -5,9 +5,9 @@ Aplikacia navody sa sklada z viacerych hlavnych casti:
 
 ## Tvorba aplikacii na zber udajov pre zivotnu situaciu/navod
 Tvorba aplikacii sa sklada z viacerych krokov:
+1. Vytvorenie statickeho prototypu aplikacie cez gov.uk prototype. Podstatne je tu vyladit flow, texty, chybove hlasky.
 1. spisanie toho ake udaje je potrebne od pouzivatela vyziadat pre toto podanie/zivotnu situaciu. Je mozne, ze v ramci jedne ZS sa pri jednotlivych podaniach budu ziadat tieto udaje duplicitne (napr. meno, priezvisko, adresa, datum narodenia dietata, meno manzelky....) a preto je potrebne tieto udaje drzat v spolocnom zdielanom modeli. Zatial ich staci [vypisat sem](https://github.com/slovensko-digital/ekosystem/blob/master/navody/data-model.md).
-2. Vytvorenie statickeho prototypu aplikacie cez gov.uk prototype. Podstatne je tu vyladit flow, texty, chybove hlasky.
-3. Programovanie samotnej aplikacie, napojenie na API centraly, zasielanie vyplnenych udajov smerom na centralu.
+1. Programovanie samotnej aplikacie, napojenie na API centraly, zasielanie vyplnenych udajov smerom na centralu.
 
 Zoznam aplikacii, ktore treba urobit 
 
