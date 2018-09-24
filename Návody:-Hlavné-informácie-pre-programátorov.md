@@ -10,9 +10,11 @@ Tvorba aplikacii sa sklada z viacerych krokov:
 3. Programovanie samotnej aplikacie, napojenie na API centraly, zasielanie vyplnenych udajov smerom na centralu.
 
 Zoznam aplikacii, ktore treba urobit (https://docs.google.com/document/d/18Tp_HiiXIgWZlCG4jduXNtxLGx7TGZcEDhO-pOP4UIw/edit)
-- zmena trvaleho bydliska
-- zalozenie zivnosti 
-- zalozenie sro
-- prepis auta na firmu
-- narodenie dietata
+- [ ] [zmena trvaleho bydliska](https://github.com/slovensko-digital/ekosystem/issues/29)
+- [ ] [zalozenie zivnosti](https://github.com/slovensko-digital/ekosystem/issues/30)
+- [ ] [zalozenie sro](https://github.com/slovensko-digital/ekosystem/issues/31)
+- [ ] [prepis auta na firmu](https://github.com/slovensko-digital/ekosystem/issues/32)
+- [ ] [narodenie dietata](https://github.com/slovensko-digital/ekosystem/issues/33)
+
+
 
